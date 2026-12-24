@@ -57,3 +57,19 @@ def lerp(a, b, t):
     if t > 1:
         t = 1
     return a + (b - a) * t
+
+
+def broken_call():
+    # wrong number of arguments (lerp takes 3)
+    return lerp(1, 2)
+
+
+def broken_noncallable():
+    value = 3
+    return value()
+
+
+def broken_format(a):
+    return "{0} {1} {2}".format(a)
+
+# T4b fresh-analysis commit 2026-12-24T07:14:06Z
