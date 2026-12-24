@@ -73,3 +73,12 @@ def broken_format(a):
     return "{0} {1} {2}".format(a)
 
 # T4b fresh-analysis commit 2026-12-24T07:14:06Z
+
+
+def broken_clamp_call():
+    # clamp() takes 3 arguments
+    return clamp(1)
+
+
+def broken_format_four(a, b):
+    return "{0} {1} {2} {3}".format(a, b)
